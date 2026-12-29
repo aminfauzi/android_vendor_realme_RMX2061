@@ -131,7 +131,7 @@
   "VendorTag": "com.oplus.aps.params.rectify",
   "Type": "Int32",
   "Count": "8",
-  "Value": "  7,           2,                 5,                     3441,        50,           210,             1,              1",
+  "Value": "  7,           2,                 5,                     256,        50,           210,             1,              1",
   "Comment": "satCameraId, ultraWideCameraId, frontUltraWideCameraId, caliDataLen, estimateTime, runTimeMemSize,  userArcPreview, useArcCapture"
 },
 
