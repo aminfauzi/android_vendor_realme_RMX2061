@@ -277,7 +277,6 @@ PRODUCT_COPY_FILES += \
     vendor/realme/RMX2061/proprietary/vendor/etc/qdcm_calib_data_samsung_amb655uv01_amoled_fhd+_panel_no_DSC.xml:$(TARGET_COPY_OUT_VENDOR)/etc/qdcm_calib_data_samsung_amb655uv01_amoled_fhd+_panel_no_DSC.xml \
     vendor/realme/RMX2061/proprietary/vendor/etc/qdcm_calib_data_samsung_ams643xf01_amoled_fhd+_panel_without_DSC.xml:$(TARGET_COPY_OUT_VENDOR)/etc/qdcm_calib_data_samsung_ams643xf01_amoled_fhd+_panel_without_DSC.xml \
     vendor/realme/RMX2061/proprietary/vendor/etc/qdcm_calib_data_samsung_ams643xy01_amoled_fhd+_panel_without_DSC.xml:$(TARGET_COPY_OUT_VENDOR)/etc/qdcm_calib_data_samsung_ams643xy01_amoled_fhd+_panel_without_DSC.xml \
-    vendor/realme/RMX2061/proprietary/vendor/etc/sensors/hals.conf:$(TARGET_COPY_OUT_VENDOR)/etc/sensors/hals.conf \
     vendor/realme/RMX2061/proprietary/vendor/firmware/CAMERA_ICP.elf:$(TARGET_COPY_OUT_VENDOR)/firmware/CAMERA_ICP.elf \
     vendor/realme/RMX2061/proprietary/vendor/firmware/dpAP_full.mbn:$(TARGET_COPY_OUT_VENDOR)/firmware/dpAP_full.mbn \
     vendor/realme/RMX2061/proprietary/vendor/firmware/dpAP_mini.mbn:$(TARGET_COPY_OUT_VENDOR)/firmware/dpAP_mini.mbn \
