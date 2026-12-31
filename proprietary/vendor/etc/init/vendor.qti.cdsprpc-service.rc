@@ -35,6 +35,7 @@ service vendor.cdsprpcd /vendor/bin/cdsprpcd
    class main
    user system
    group system
+   setenv ADSP_LIBRARY_PATH "/vendor/dsp/cdsp;/odm/lib/rfsa/adsp;/vendor/lib/rfsa/adsp;/system/vendor/lib/rfsa/adsp;/system/lib/rfsa/adsp;/dsp;/vendor/dsp"
 
 on property:vendor.fastrpc.disable.cdsprpcd.daemon=1
    stop vendor.cdsprpcd
